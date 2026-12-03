@@ -1,7 +1,7 @@
 # Programming in C
 
-Name:Akash Kumar Maurya
-Roll No: 26070521109
+Name:Anuj Agrawal
+Roll No: 26070521091
 Course: Programming in C, Batch 2026-30
 
 ## Contents
