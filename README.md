@@ -1,6 +1,6 @@
 # Programming in C
 
-Name:Anuj Agrawal
+Name: Anuj Agrawal
 Roll No: 26070521091
 Course: Programming in C, Batch 2026-30
 
